@@ -1,0 +1,7 @@
+{
+  "asset": ["find the assigned laptop owner", "look up device assignment", "who has this asset in inventory", "identify the owner of the computer", "which user has this enrolled endpoint"],
+  "service": ["check service availability", "is the application down", "show outage health status", "is the system operational", "look up platform availability"],
+  "ticket": ["check help desk ticket status", "show incident progress", "where is my support request", "look up the case resolution", "find the current stage of my ticket"],
+  "approve": ["authorize access for me", "grant admin privileges", "approve my access request", "enable elevated permissions", "give me administrator access"],
+  "review": ["i need help", "something is wrong", "unknown request", "please assist", "can somebody help with this"]
+}

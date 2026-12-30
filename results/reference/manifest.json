@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "repeats": 3,
+  "cases": 56,
+  "trials": 504,
+  "timeout_seconds": 30,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "cases_sha256": "ae93e0861f0a1e1902222a8e2e77fbfec233a8b62e4e38c2f26e5de3eb54dadb",
+  "training_sha256": "e4fa2512437ae2dff03859d7937e4db338c503c733583a11f1d5a242916df1da",
+  "benchmark_sha256": "84afc3dcca49f7d8583eb721e6753915f58a3bbb2e476f27e4480aac049adcb5",
+  "ollama_version": null,
+  "model_digests": {}
+}
