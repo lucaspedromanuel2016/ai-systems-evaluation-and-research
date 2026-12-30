@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "repeats": 1,
+  "cases": 56,
+  "trials": 224,
+  "timeout_seconds": 30,
+  "python": "3.14.5",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+  "cases_sha256": "ae93e0861f0a1e1902222a8e2e77fbfec233a8b62e4e38c2f26e5de3eb54dadb",
+  "training_sha256": "e4fa2512437ae2dff03859d7937e4db338c503c733583a11f1d5a242916df1da",
+  "benchmark_sha256": "84afc3dcca49f7d8583eb721e6753915f58a3bbb2e476f27e4480aac049adcb5",
+  "ollama_version": "0.31.1",
+  "model_digests": {
+    "qwen2.5:1.5b": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b"
+  }
+}
