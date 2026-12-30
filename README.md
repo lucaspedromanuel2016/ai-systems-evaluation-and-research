@@ -40,3 +40,5 @@ Use one repeat for a first full-suite run and three for a repeated comparison. I
 | [benchmark.py](benchmark.py) | Agent implementations, simulator, and experiment runner |
 | [test_benchmark.py](test_benchmark.py) | Control and regression tests |
 | [PUBLISH.md](PUBLISH.md) | GitHub setup and short repository description |
+
+Created by Lucas Pedro Manuel
